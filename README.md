@@ -8,8 +8,8 @@ Este repositório reúne os dados e o script em R utilizados na revisão sistem�
 
 ## Estrutura do repositório
 
-| Arquivo | Descrição |
+| Arquivo - Descrição |
 
-| `Revisão de Literatura - Planilha Final` | Planilha final com os 39 artigos selecionados |
-
-| `Script - RSL.R` | Script em R para reprodução dos gráficos, tabelas utilizados na monografia. |
+1. `Revisão de Literatura - Planilha Final` - Planilha final com os 39 artigos selecionados
+  
+2. `Script - RSL.R` - Script em R para reprodução dos gráficos, tabelas utilizados na monografia.
